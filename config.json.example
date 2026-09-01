@@ -1,7 +1,7 @@
 {
     "token": "TOKEN_BOT_DISCORD",
     "clientId": "ID_APP_BOT",
-    "statusChannelId": "ID_STATUS_BOT",
+    "statusChannelId": "ID_CHANNEL_STATUS_BOT",
     "ADMIN_ROLE_ID": "ID_ROLE_ADMIN",
     "PENGURUS_ROLE_ID": "ID_ROLE_PENGGURUS",
     "ChannelLogMembers": "ID_CHANNEL_LOGS_MEMBER",
