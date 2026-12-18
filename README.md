@@ -32,8 +32,8 @@ A Discord bot (Node.js + discord.js v14) for a SA-MP community. It handles membe
 ### Installation
 
 ```bash
-git clone https://github.com/USERNAME/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/Jellxyzzz/Bot-Community-By-Rajell.git
+cd Bot-Community-By-Rajell
 npm install
 cp config.json.example config.json
 # edit config.json (see the table below)
@@ -138,8 +138,8 @@ Bot Discord (Node.js + discord.js v14) untuk komunitas SA-MP. Fiturnya mencakup 
 ### Instalasi
 
 ```bash
-git clone https://github.com/USERNAME/REPO-NAME.git
-cd REPO-NAME
+git clone https://github.com/Jellxyzzz/Bot-Community-By-Rajell.git
+cd Bot-Community-By-Rajell
 npm install
 cp config.json.example config.json
 # edit config.json (lihat tabel di bawah)
